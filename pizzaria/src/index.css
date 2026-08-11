@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-carvao-950 text-white antialiased;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #120d0b;
+}
+::-webkit-scrollbar-thumb {
+  background: #e6320f;
+  border-radius: 9999px;
+}
